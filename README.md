@@ -5,7 +5,11 @@ I built this game as I had a dream about it, crazy ikr! Basically, the dream was
 
 The basic controls are
 
-A/← for moving left
-D/ → for moving right
-W/↑ for jumping
+-A/← for moving left
+-D/ → for moving right
+-W/↑ for jumping
+
+**Reference**
+-Enemy Movement : https://www.youtube.com/watch?v=tjFQlMk4rS8
+https://www.youtube.com/watch?v=juxNRBHeZsY
 <img width="1147" height="647" alt="Screenshot 2026-12-12 111306" src="https://github.com/user-attachments/assets/b049f526-eea2-422c-96bd-b773b99fe3bd" />
