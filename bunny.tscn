@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ckja7xbgasvqw"]
+
+[ext_resource type="Texture2D" uid="uid://hdp3d8ey1ng0" path="res://rabbit_scary.png" id="1_u834r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wancj"]
+radius = 113.233185
+
+[node name="Bunny" type="CharacterBody2D" unique_id=1075214703]
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1771394992]
+position = Vector2(73.99999, 262.69226)
+scale = Vector2(0.23846155, 0.2384616)
+texture = ExtResource("1_u834r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1272281448]
+position = Vector2(73.99999, 262.69226)
+scale = Vector2(0.23846155, 0.2384616)
+shape = SubResource("CircleShape2D_wancj")
