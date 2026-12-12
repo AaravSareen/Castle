@@ -1,7 +1,8 @@
 extends CharacterBody2D
 
 
-const SPEED = 400
+var speed = 250
+var normal_speed = 250
 const JUMP_VELOCITY = -900.0
 @onready var sprite_2d: AnimatedSprite2D = $Sprite2D
 var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")
@@ -23,10 +24,14 @@ func _physics_process(delta: float) -> void:
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction = Input.get_axis("left", "right")
 	if direction:
-		velocity.x = direction * SPEED
+		velocity.x = direction * speed
 	else:
 		velocity.x = move_toward(velocity.x, 0, 12)
 
 	move_and_slide()
 	var isLeft = velocity.x <0
 	sprite_2d.flip_h = isLeft
+func boost_speed(new_speed, duration):
+	speed = new_speed
+	await get_tree().create_timer(duration).timeout
+	speed= normal_speed
