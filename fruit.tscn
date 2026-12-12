@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://4sxnbq6j0vgb"]
+
+[ext_resource type="PackedScene" uid="uid://d4hnk2ju815u4" path="res://hidden_fruit.tscn" id="1_dajs1"]
+
+[node name="Node2D" type="Node2D" unique_id=779957354]
+
+[node name="hidden_fruit" parent="." unique_id=464850208 instance=ExtResource("1_dajs1")]
+position = Vector2(57, 7)
