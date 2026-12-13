@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 
 var speed = 250
-var normal_speed = 250
+var normal_speed = 300
 const JUMP_VELOCITY = -900.0
 @onready var sprite_2d: AnimatedSprite2D = $Sprite2D
 var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")

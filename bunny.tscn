@@ -12,6 +12,7 @@ radius = 23.021729
 [node name="Bunny" type="CharacterBody2D" unique_id=1075214703]
 position = Vector2(275, 75)
 script = ExtResource("1_dvrf6")
+metadata/_edit_group_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1771394992]
 position = Vector2(-80.50001, 43.769234)
@@ -19,8 +20,8 @@ scale = Vector2(0.21153846, 0.2115385)
 texture = ExtResource("1_u834r")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1272281448]
-position = Vector2(-79.00001, 44)
-scale = Vector2(0.23846155, 0.2384616)
+position = Vector2(-79, 44)
+scale = Vector2(0.23846154, 0.2384616)
 shape = SubResource("CircleShape2D_wancj")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=1492615846]
