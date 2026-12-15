@@ -7,7 +7,7 @@ The basic controls are
 
 -A/← for moving left
 -D/ → for moving right
--W/↑ for jumping
+-space bar-↑ for jumping
 
 Press Start and use these controls
 **Reference**
