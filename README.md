@@ -9,7 +9,11 @@ The basic controls are
 -D/ → for moving right
 -W/↑ for jumping
 
+Press Start and use these controls
 **Reference**
 -Enemy Movement : https://www.youtube.com/watch?v=tjFQlMk4rS8
 https://www.youtube.com/watch?v=juxNRBHeZsY
+
+- Art : https://pixelfrog-assets.itch.io/pixel-adventure-1
+
 <img width="1147" height="647" alt="Screenshot 2026-12-12 111306" src="https://github.com/user-attachments/assets/b049f526-eea2-422c-96bd-b773b99fe3bd" />
