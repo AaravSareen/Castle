@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://beybj0nuubja5"]
+
+[ext_resource type="Script" uid="uid://vgax0lbj8dvx" path="res://scenes/main_menu.gd" id="1_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://c1i1yn8tdq2ry" path="res://image/Yellow.png" id="1_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://drwfwkvbg7r1l" path="res://image/castle.png" id="2_bqqt6"]
+[ext_resource type="PackedScene" uid="uid://csfm3yajyqpem" path="res://scenes/win.tscn" id="4_8ln24"]
+[ext_resource type="PackedScene" uid="uid://cdk4vyb2d1kvg" path="res://scenes/lose.tscn" id="5_rtw2f"]
+
+[node name="Node" type="Node" unique_id=284804935]
+script = ExtResource("1_bqqt6")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=2100931655]
+texture_filter = 1
+offset_right = 1150.0
+offset_bottom = 661.0
+texture = ExtResource("1_ekxnf")
+stretch_mode = 1
+
+[node name="level1" type="Button" parent="." unique_id=1737339667]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -125.0
+offset_top = 23.0
+offset_right = 97.0
+offset_bottom = 109.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 33
+text = "Start Game"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=577097658]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -223.0
+offset_top = -114.0
+offset_right = 216.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bqqt6")
+
+[node name="Win" parent="." unique_id=270310468 instance=ExtResource("4_8ln24")]
+offset_left = -497.0
+offset_top = 139.0
+offset_right = -226.0
+offset_bottom = 227.0
+theme_override_font_sizes/font_size = 64
+text = "You Win!"
+
+[node name="Lose" parent="." unique_id=1566648277 instance=ExtResource("5_rtw2f")]
+offset_left = 1442.0
+offset_top = 368.0
+offset_right = 1736.0
+offset_bottom = 456.0
+theme_override_font_sizes/font_size = 64
+text = "You Lose!"
+
+[node name="ResultLabel" type="Label" parent="." unique_id=846399702]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -0.5
+offset_right = 0.5
+offset_bottom = 88.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.74657696, 0.99303645, 0.9453582, 1)
+theme_override_font_sizes/font_size = 64
+
+[connection signal="pressed" from="level1" to="." method="_on_level_1_pressed"]

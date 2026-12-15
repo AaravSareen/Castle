@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://545ytsouqhkq"]
+
+[ext_resource type="Script" uid="uid://bhtk4u8wkr43n" path="res://scenes/trophy.gd" id="1_dhcmp"]
+[ext_resource type="Texture2D" uid="uid://cf1afn161tfxw" path="res://image/End (Pressed) (64x64).png" id="1_nxsgq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dhcmp"]
+atlas = ExtResource("1_nxsgq")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jajkd"]
+atlas = ExtResource("1_nxsgq")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5lkj5"]
+atlas = ExtResource("1_nxsgq")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xe4vm"]
+atlas = ExtResource("1_nxsgq")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ncplu"]
+atlas = ExtResource("1_nxsgq")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3l20a"]
+atlas = ExtResource("1_nxsgq")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mqpif"]
+atlas = ExtResource("1_nxsgq")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kn0x8"]
+atlas = ExtResource("1_nxsgq")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mt6rs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dhcmp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jajkd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5lkj5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xe4vm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ncplu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3l20a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mqpif")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kn0x8")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wancj"]
+radius = 32.0
+height = 64.0
+
+[node name="Trophy" type="Area2D" unique_id=1381231897]
+collision_mask = 3
+script = ExtResource("1_dhcmp")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=454317869]
+sprite_frames = SubResource("SpriteFrames_mt6rs")
+frame_progress = 0.85330147
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=888665714]
+position = Vector2(2, 7)
+shape = SubResource("CapsuleShape2D_wancj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

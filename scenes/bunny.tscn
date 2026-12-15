@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://ckja7xbgasvqw"]
+
+[ext_resource type="Script" uid="uid://bh4abcsjjq1nw" path="res://scenes/bunny.gd" id="1_dvrf6"]
+[ext_resource type="Texture2D" uid="uid://hdp3d8ey1ng0" path="res://image/rabbit_scary.png" id="1_u834r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wancj"]
+radius = 92.35332
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mt6rs"]
+radius = 29.068884
+
+[node name="Bunny" type="CharacterBody2D" unique_id=1075214703]
+position = Vector2(275, 75)
+script = ExtResource("1_dvrf6")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1771394992]
+position = Vector2(-80.50001, 43.769234)
+scale = Vector2(0.21153846, 0.2115385)
+texture = ExtResource("1_u834r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1272281448]
+position = Vector2(-79, 44)
+scale = Vector2(0.23846154, 0.2384616)
+shape = SubResource("CircleShape2D_wancj")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1492615846]
+position = Vector2(-74, 39)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1524173512]
+position = Vector2(-5, 5)
+shape = SubResource("CircleShape2D_mt6rs")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=1870425067]
+
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

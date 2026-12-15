@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://csfm3yajyqpem"]
+
+[ext_resource type="Script" uid="uid://bqj5y8okgb7en" path="res://scenes/win.gd" id="1_r4oei"]
+
+[node name="Win" type="Label" unique_id=270310468]
+offset_left = 147.0
+offset_top = 295.0
+offset_right = 187.0
+offset_bottom = 318.0
+script = ExtResource("1_r4oei")
+
+[node name="Timer" type="Timer" parent="." unique_id=1277040818]
+wait_time = 1.5
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

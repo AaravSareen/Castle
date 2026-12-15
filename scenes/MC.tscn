@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bcy57adcn6i7p"]
 
 [ext_resource type="Script" uid="uid://mjsnvh7d7rqx" path="res://scenes/mc.gd" id="1_vse4h"]
-[ext_resource type="Texture2D" uid="uid://djqmvusyjb8bw" path="res://Jump (32x32).png" id="2_ek8dt"]
-[ext_resource type="Texture2D" uid="uid://bwg1fvfm53i6e" path="res://Idle (32x32).png" id="2_k6x7g"]
-[ext_resource type="Texture2D" uid="uid://06rm1mkwnupy" path="res://Run (32x32).png" id="4_ssaja"]
+[ext_resource type="Texture2D" uid="uid://djqmvusyjb8bw" path="res://image/Jump (32x32).png" id="2_ek8dt"]
+[ext_resource type="Texture2D" uid="uid://bwg1fvfm53i6e" path="res://image/Idle (32x32).png" id="2_k6x7g"]
+[ext_resource type="Texture2D" uid="uid://06rm1mkwnupy" path="res://image/Run (32x32).png" id="4_ssaja"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6kc07"]
 atlas = ExtResource("2_k6x7g")

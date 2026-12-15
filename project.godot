@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Castle"
-run/main_scene="uid://djlt203gby8bs"
+run/main_scene="uid://beybj0nuubja5"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="res://image/icon.svg"
+
+[autoload]
+
+Global="*uid://6lxk0wilr141"
 
 [display]
 

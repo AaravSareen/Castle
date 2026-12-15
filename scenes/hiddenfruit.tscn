@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://dcowhtj4knb73"]
+
+[ext_resource type="Texture2D" uid="uid://c8skftjib6cpp" path="res://image/Cherries.png" id="1_dou0c"]
+[ext_resource type="Script" uid="uid://c1i8xyth4c85d" path="res://scenes/hiddenfruit.gd" id="1_qyq2s"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qyq2s"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j1ddg"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vp707"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c7s2d"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s6brb"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fio31"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_msjc6"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jji88"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y8fyn"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_772na"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a7q1d"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e0n5q"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(352, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vdalx"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(384, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4rwdp"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(416, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ldoh"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(448, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ludwu"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(480, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ydewn"]
+atlas = ExtResource("1_dou0c")
+region = Rect2(512, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mt6rs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qyq2s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j1ddg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vp707")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c7s2d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s6brb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fio31")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_msjc6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jji88")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y8fyn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_772na")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a7q1d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e0n5q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vdalx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4rwdp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ldoh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ludwu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ydewn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h3f2p"]
+radius = 19.026299
+
+[node name="hiddenfruit" type="Area2D" unique_id=1503224271]
+collision_mask = 3
+script = ExtResource("1_qyq2s")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=449174209]
+texture_filter = 1
+position = Vector2(17.5, 17.5)
+scale = Vector2(2.09375, 2.09375)
+sprite_frames = SubResource("SpriteFrames_mt6rs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1107534549]
+texture_filter = 1
+position = Vector2(16, 19)
+shape = SubResource("CircleShape2D_h3f2p")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

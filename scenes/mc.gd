@@ -1,12 +1,13 @@
 extends CharacterBody2D
 
 
-var speed = 250
+var speed = 270
 var normal_speed = 300
 const JUMP_VELOCITY = -900.0
 @onready var sprite_2d: AnimatedSprite2D = $Sprite2D
 var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")
-
+func _ready() -> void:
+	add_to_group("player")
 func _physics_process(delta: float) -> void:
 	if (velocity.x >1 || velocity.x <-1):
 		sprite_2d.animation = "running"
